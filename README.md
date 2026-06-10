@@ -1,77 +1,86 @@
-# Cloud Data & AI Engineer | Azure & Databricks Ecosystem
+# Data Science & AI Engineering Student | Azure · ML · Full-Stack AI
 
-Production-focused software engineer specializing in building high-throughput data lakehouses, distributed processing pipelines, and production-grade agentic AI systems. Experienced in designing resilient cloud architectures, implementing strict DataOps/MLOps practices, and optimizing query and model latency.
-
----
-
-### 💻 Core Competencies & Infrastructure Stack
-
-```
- Cloud Platforms   ➔  Microsoft Azure (Synapse, Data Factory, Event Hubs, Key Vault)
- Data Lakehouses   ➔  Azure Databricks, Apache Spark, Delta Lake (Medallion Architecture)
- AI & Agentic Ops  ➔  LangGraph, LangChain, LlamaIndex, Qdrant Vector DB, Azure OpenAI
- DataOps / MLOps   ➔  dbt Core, Terraform (IaC), Docker & Docker Compose, GitHub Actions
- Analytics Core    ➔  Advanced SQL, Python (PySpark, pandas, scikit-learn), Power BI (DAX)
-```
+Final-year Data Science & AI Engineering student at TEK-UP University (graduating 2027), building hands-on experience across cloud data pipelines, machine learning systems, and full-stack AI applications. Currently completing Microsoft Azure certifications and actively seeking a PFE internship in Europe (Feb/Mar 2027).
 
 ---
 
-### 🏆 Credentials & Certifications
+### 💻 Core Competencies & Stack
 
 ```
-[DP-203]  Microsoft Certified: Azure Data Engineer Associate
-[ADB-SP]  Databricks Certified: Associate Developer for Apache Spark
-[AI-102]  Microsoft Certified: Azure AI Engineer Associate
-[DP-900]  Microsoft Certified: Azure Data Fundamentals
+ Cloud Platforms   ➔  Microsoft Azure (ADF, ADLS Gen2, Azure SQL) — learning
+ Data Engineering  ➔  ETL/ELT pipelines, Delta Lake basics, Apache Spark fundamentals
+ AI & ML           ➔  scikit-learn, XGBoost, RAG pipelines, LangGraph, LangChain
+ Backend & APIs    ➔  FastAPI, Django (Python), PostgreSQL, SQLAlchemy
+ Frontend & Mobile ➔  React, React Native (Expo), TypeScript
+ DevOps & Tools    ➔  Docker, Docker Compose, Git & GitHub, MLflow, Jupyter
 ```
 
 ---
 
-### 🛠️ Production-Grade Systems & Portfolios
+### 🏆 Certifications & Learning Path
 
-#### 🖥️ Enterprise RAG Engine & LLMOps Pipeline
-*A robust, containerized document intelligence pipeline designed for low-latency semantic retrieval and automatic drift evaluation.*
 ```
-                           [Ingestion Flow]
-Document Input ➔ FastAPI Parser ➔ Qdrant DB ➔ Cohere Reranking ➔ Azure OpenAI ➔ Ragas Evaluation
+[DP-900]  Microsoft Azure Data Fundamentals          — in progress, target Jul 2026
+[AI-102]  Microsoft Azure AI Engineer Associate      — planned, target Aug 2026
+[DP-203]  Microsoft Azure Data Engineering Associate — planned, target Sep 2026
+[ADB-SP]  Databricks Certified: Data Engineer Assoc — planned, target Oct 2026
+[TOEFL]   TOEFL iBT                                  — planned, target Aug 2026
 ```
-* **Production Focus**: Implemented hybrid search (BM25 lexical + dense vectors) and reranking to reduce token context payload by 40% while maintaining 92% answer faithfulness.
-* **Ops & Validation**: Integrated automated evaluation loops via `Ragas` to trigger alerts on response drift. Metrics exposed via Prometheus and visualized on Grafana.
-* **Tooling**: FastAPI, Qdrant, LangChain, Ragas, Cohere, Docker, Prometheus, Python.
-* **Code Repository**: [`[Enterprise-RAG-Engine]`](https://github.com/yourusername/enterprise-rag-engine)
-
-#### ⚡ Real-Time Medallion Lakehouse Pipeline
-*A high-throughput streaming architecture processing simulated transactional clickstreams from event streaming to analytical dashboards.*
-```
-                           [Medallion Flow]
-Raw JSON Logs ➔ Azure Event Hubs ➔ Spark Structured Streaming ➔ Delta Lake (Bronze/Silver/Gold) ➔ dbt ➔ Power BI
-```
-* **Production Focus**: Constructed a self-healing streaming pipeline in Azure Databricks with schema enforcement and evolution rules. Configured Z-Ordering and partitioning on Delta tables, reducing downstream BI query execution times by 55%.
-* **Ops & Validation**: Implemented continuous data-quality testing using `dbt test` within a GitHub Actions CI/CD pipeline, preventing corrupt records from entering the Gold schema.
-* **Tooling**: Azure Databricks, Apache Spark, Delta Lake, Azure Event Hubs, dbt Core, Terraform, GitHub Actions.
-* **Code Repository**: [`[Lakehouse-Streaming-Pipeline]`](https://github.com/yourusername/lakehouse-streaming-pipeline)
-
-#### 🤖 Autonomous Collaborative Multi-Agent Platform
-*A state-driven multi-agent execution framework coordinating parallel web research, SQL synthesis, and human-in-the-loop validation.*
-```
-                           [Orchestration Flow]
-User Prompts ➔ LangGraph Supervisor ➔ Specialized Workers (SQL / Research) ➔ Human Approval Gate ➔ DB Action
-```
-* **Production Focus**: Engineered state-machine orchestration using `LangGraph` to manage long-running tasks. Built state persistence via Redis and enabled live token streaming to client frontends.
-* **Ops & Validation**: Incorporated strict human-in-the-loop approval nodes to prevent unauthorized database executions, ensuring secure enterprise boundaries.
-* **Tooling**: LangGraph, FastAPI, WebSockets, Redis, Streamlit, PostgreSQL.
-* **Code Repository**: [`[Multi-Agent-Operations]`](https://github.com/yourusername/multi-agent-operations)
 
 ---
 
-### 🌐 System Engineering Parameters
-* **Quality Assurance**: 100% of pipeline codes run through unit testing pipelines (`pytest`) and database constraints validation (`dbt test`).
-* **IaC & Deployment**: Zero manual infrastructure setups. Environment deployments are fully defined using Terraform and containerized via multi-stage Docker builds.
-* **Language Validation**: English (C1 - Full Professional Proficiency) | French (B2 - Professional Working Proficiency) | Korean (Conversational Comprehension)
+### 🛠️ Projects
+
+#### 🛒 Online Shopper Purchase Intention Prediction
+*End-to-end ML pipeline predicting e-commerce purchase intent on the UCI Online Shoppers dataset (12,330 sessions).*
+```
+                        [Pipeline Flow]
+Raw Data ➔ EDA ➔ SMOTE Balancing ➔ GridSearchCV Tuning ➔ MLflow Tracking ➔ FastAPI ➔ React Dashboard
+```
+* **ML**: Trained and compared 4 models (Logistic Regression, Decision Tree, Random Forest, HistGradientBoosting). Best: **89.3% accuracy · 0.928 ROC-AUC**.
+* **Ops**: All 4 runs tracked in a single MLflow experiment with comparison tags; best model auto-tagged and persisted.
+* **Deployment**: FastAPI backend (5 endpoints including batch prediction) + React + Vite dashboard with grouped bar charts, radar chart, and a 17-field prediction form; fully containerized with Docker Compose.
+* **Tooling**: Python, scikit-learn, MLflow, SMOTE, FastAPI, React, Vite, Docker.
+* **Code Repository**: [Online-Shopper-Purchase-Intention-Prediction](https://github.com/oussemaferchichi/Online-Shopper-Purchase-Intention-Prediction-using-an-End-to-End-ML-Pipeline)
 
 ---
 
-### 📫 Contact & Relocation Meta
-* **Availability**: Open to European PFE internships (starting Feb/Mar 2027) and Graduate Roles.
-* **Relocation**: Fully prepared for relocation (Netherlands 🇳🇱 / Belgium 🇧🇪 / France 🇫🇷). *Netherlands visa pathway requires no blocked account (handled via IND recognized sponsorship).*
-* **LinkedIn**: [/in/ooussamafferchichi/](https://www.linkedin.com/in/ooussamafferchichi/) | **Email**: [oussemagd4@gmail.com](mailto:oussemagd4@gmail.com)
+#### 👗 Closet — Smart Fashion BI/AI Application
+*Full-stack mobile app merging zero-shot AI garment classification, real-time weather integration, and wardrobe business intelligence.*
+```
+                        [Architecture Flow]
+React Native App ➔ FastAPI Backend ➔ PostgreSQL / MinIO (S3)
+                        ↕
+          AI Service (FashionSigLIP) · Weather Service · Recommendation Engine
+```
+* **AI**: Zero-shot garment classification using **Marqo FashionSigLIP** — automatically extracts category, color, style, pattern, and fabric with no prior training. Background removal via **rembg (U²-Net)**.
+* **Stylist Engine**: Daily outfit generator using color harmony rules (complementary + analogous); weather-synced suggestions via OpenWeatherMap with city autocomplete.
+* **BI Dashboard**: Proprietary style-score metric, wardrobe composition pie charts, color palette breakdown, sleeping-item detection, and cost-per-wear tracking.
+* **Tooling**: React Native, Expo SDK 54, TypeScript, FastAPI, PostgreSQL, MinIO, Docker Compose.
+* **Team Project**: Built as a capstone BI & AI project with [Khaled Briki](https://github.com/Bril3d) and Mohamed Amine Guesmi.
+
+---
+
+#### 🍽️ Recipe Sharing Platform with AI Ingredient Substituter
+*Collaborative web platform for sharing and discovering recipes, featuring an AI-powered ingredient substitution module adapting recipes to dietary needs and allergies.*
+```
+                        [Sprint 1 — Completed]
+Repo Setup · Django + PostgreSQL Architecture · User Auth (Registration / Login / Hashed Passwords)
+```
+* **Sprint 1 scope**: Initialized GitHub repository, defined Scrum workflow with Jira, set up Django + PostgreSQL backend, and implemented secure user authentication (registration, login, hashed passwords, session management).
+* **Full roadmap**: Recipe CRUD with images and tags, search & filters by category/ingredient/diet, favorites & ratings, AI ingredient substituter (click-to-suggest alternatives based on user allergy profile), personal preferences dashboard.
+* **Tooling**: Django (Python), PostgreSQL, HTML5/CSS3/JavaScript, GitHub, Jira.
+* **Team Project**: Agile team project (Scrum); Sprint 1 delivered.
+
+---
+
+### 🌐 Profile Parameters
+* **Quality bar**: All ML projects include experiment tracking (MLflow), Docker packaging, and documented pipelines.
+* **Language stack**: Arabic (Native) · English (C1 — Full Professional) · French (Basic — improving) · German (A1 — beginner)
+
+---
+
+### 📫 Contact & Availability
+* **Availability**: Open to European PFE internships (starting Feb/Mar 2027) and graduate roles.
+* **Relocation**: Fully prepared — Netherlands 🇳🇱 / Belgium 🇧🇪 / France 🇫🇷 *(Netherlands: IND-recognized sponsorship pathway, no blocked account required).*
+* **LinkedIn**: [/in/ooussamafferchichi/](https://www.linkedin.com/in/ooussamafferchichi/) | **Email**: [oussemagd4@gmail.com](mailto:oussemagd4@gmail.com) | **GitHub**: [github.com/oussemaferchichi](https://github.com/oussemaferchichi)
